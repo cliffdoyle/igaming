@@ -32,7 +32,7 @@ function ontariogamers_seo_description() {
     $desc = '';
 
     if (is_front_page()) {
-        $desc = 'We deposited $20 via Interac at 6 AGCO-licensed Ontario casinos and timed real withdrawals. Compare payout times, ratings, pros and cons.';
+        $desc = 'We reviewed and ranked all the 80+ AGCO-registered online casinos Ontario in 2026. Compare our top picks by games, payouts, mobile, and more.';
     } elseif (is_post_type_archive('payment_guide')) {
         $desc = 'Tested guides to depositing and withdrawing at AGCO-licensed Ontario casinos: Interac e-Transfer and more, with real minimum deposits, fees and payout times.';
     } elseif (is_singular()) {
@@ -149,7 +149,9 @@ add_filter('document_title_parts', function ($parts) {
  */
 add_filter('pre_get_document_title', function ($title) {
     if (is_front_page()) {
-        return 'Best Online Casinos Ontario - Top 6 AGCO Licensed Sites';
+        // Month comes from Appearance → Homepage Top 6 → "Last tested".
+        $month = function_exists('ontariogamers_top6_date') ? ontariogamers_top6_date('last_tested') : '';
+        return 'Best Online Casinos in Ontario' . ($month ? ' - ' . $month : '') . ' | OntarioGamers.ca';
     }
     if (is_post_type_archive('payment_guide')) {
         return 'Ontario Casino Payment Methods – Deposit & Withdrawal Guides';
