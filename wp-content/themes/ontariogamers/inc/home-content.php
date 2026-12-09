@@ -63,15 +63,16 @@ function ontariogamers_home_faqs() {
 function ontariogamers_home_test_log() {
     return array(
         array('slug' => 'betmgm',      'name' => 'BetMGM Ontario',                'device' => 'iPhone + desktop', 'result' => 'My payout was completed in 6 hours and 15 minutes', 'advertised' => 'Up to 3 business days'),
-        array('slug' => 'bet365',      'name' => 'bet365 Ontario',                'device' => 'Desktop + iPhone', 'result' => 'My withdrawal came through in 1 hour and 42 minutes', 'advertised' => 'Up to 3 working days', 'fastest' => true),
-        array('slug' => 'tonybet',     'name' => 'TonyBet Ontario',               'device' => 'iPhone + desktop', 'result' => 'My payout arrived in 13 hours via Interac. I also tested a $107 Visa payout that reached my bank account after 7 hours and 13 minutes', 'advertised' => 'Up to 5 business days'),
+        array('slug' => 'fanduel',     'name' => 'FanDuel Casino Ontario',        'device' => 'Desktop + iPhone', 'result' => 'My withdrawal came through in 27 hours and 22 minutes', 'advertised' => 'Up to 5 working days'),
         array('slug' => 'jackpotcity', 'name' => 'Jackpot City Casino Ontario',   'device' => 'iPhone + desktop', 'result' => 'My cashout landed in 11 hours 43 minutes', 'advertised' => 'Up to 6 business days'),
+        array('slug' => 'tooniebet',   'name' => 'ToonieBet Ontario',             'device' => 'iPhone + desktop', 'result' => 'My payout arrived in 22 hours via Interac. I also tested a $93 PayPal payout that reached my bank account after 8 hours and 13 minutes', 'advertised' => 'Up to 5 business days'),
+        array('slug' => 'leovegas',    'name' => 'LeoVegas Casino Ontario',       'device' => 'iPhone + desktop', 'result' => 'My cashout landed in 6 hours 15 minutes', 'advertised' => 'Up to 5 business days'),
         array('slug' => 'betway',      'name' => 'Betway Ontario',                'device' => 'Desktop + iPhone', 'result' => 'I received my payout after 25 hours', 'advertised' => 'Up to 3 business days'),
         array('slug' => 'amazonslots', 'name' => 'Amazon Slots Ontario',          'device' => 'iPhone + desktop', 'result' => 'The withdrawal took longer than most, landing on the third day', 'advertised' => 'Up to 5 business days'),
         array('slug' => 'bwin',        'name' => 'bwin Casino Ontario',           'device' => 'iPhone + desktop', 'result' => 'My payout landed after 23 hours and 30 minutes', 'advertised' => 'Up to 5 business days', 'review_slug' => 'bwin-casino-ontario-review-2026'),
         array('slug' => 'northstar',   'name' => 'NorthStar Bets Casino Ontario', 'device' => 'iPhone + desktop', 'result' => 'My withdrawal came through in 4 hours and 45 minutes', 'advertised' => 'Up to 3 business days'),
-        array('slug' => 'fanduel',     'name' => 'FanDuel Casino Ontario',        'device' => 'iPhone + desktop', 'result' => 'I received my withdrawal within 24 hours', 'advertised' => 'Up to 2 business days'),
-        array('slug' => 'leovegas',    'name' => 'LeoVegas Ontario',              'device' => 'iPhone + desktop', 'result' => 'My payout landed in 2 hours and 30 minutes', 'advertised' => 'Up to 3 working days'),
+        array('slug' => 'bet365',      'name' => 'bet365 Casino Ontario',         'device' => 'iPhone + desktop', 'result' => 'I received my withdrawal in 1 hour 42 minutes', 'advertised' => 'Up to 3 working days', 'fastest' => true),
+        array('slug' => 'casinodays',  'name' => 'Casino Days Ontario',           'device' => 'iPhone + desktop', 'result' => 'My payout landed in 2 hours and 10 minutes', 'advertised' => 'Up to 24 hours'),
         array('slug' => 'caesars',     'name' => 'Caesars Palace',                'device' => 'Mobile + app',     'result' => 'My cashout took 3 hours and 10 minutes', 'advertised' => 'Up to 5 business days'),
     );
 }
@@ -96,6 +97,7 @@ function ontariogamers_home_licensed() {
  */
 function ontariogamers_home_news_items() {
     return array(
+        array('date' => 'November 25, 2026', 'text' => 'iGaming Ontario’s monthly market performance report revealed October 2026 had the highest monthly wagering activity with online players placing a record $10.7 billion in cash wagers and operators making a record $450.5 million in non-adjusted gross gaming revenue.'),
         array('date' => 'November 11, 2026', 'text' => 'Maverick Games ceases its operations in Ontario after acquiring its AGCO license in May 2025.'),
         array('date' => 'October 28, 2026',  'text' => 'iGaming Ontario’s monthly market report reveals Ontarians wagered $9.71 billion and had a record of 1.4 million active player accounts across provincially licensed online casinos, sportsbooks, and poker rooms.', 'slug' => 'ontario-igaming-hits-9-71b-casino-still-makes-82-of-all-revenue'),
         array('date' => 'October 26, 2026',  'text' => 'The International Association of Gaming Regulators (IAGR) launches a new free-to-use tool that lets players check if an iGaming site is licensed in various Canadian provinces, including Ontario.'),

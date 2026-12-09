@@ -12,8 +12,8 @@ server and deployments see [../DEPLOY.md](../DEPLOY.md).
 
 | Change | Where to see it | Managed in wp-admin at |
 |---|---|---|
-| **Homepage (December 2026 rewrite)** — "Best Online Casinos in Ontario": Top 6 table, 6 in-depth reviews (BetMGM, bet365, TonyBet, Jackpot City, Betway, Amazon Slots), other casinos worth considering, How We Rate (with Vanessa's quote), 11-casino test log, rating criteria, Why Trust, legality, licensed-casinos table, sign-up, news, responsible gambling + helplines, 10 FAQs | https://ontariogamers.ca/ | **Appearance → Homepage Top 6** (links, logos, dates, screenshots) |
-| **Other casinos** — every other casino review (bwin, NorthStar…) + "Top-Rated Ontario Sportsbooks" (TonyBet Sportsbook), under "Other Ontario Online Casino Sites Worth Considering" | Homepage → "More Casinos" | **Casino Reviews** (each review's details box) |
+| **Homepage (updated 9 Dec 2026)** — "Best Online Casinos in Ontario": Top 6 table, 6 in-depth reviews (BetMGM, FanDuel, Jackpot City, ToonieBet, LeoVegas, Casino Days), other casinos worth considering, How We Rate (with Vanessa's quote), 12-casino test log, rating criteria, Why Trust, legality, licensed-casinos table, sign-up, news, responsible gambling + helplines, 10 FAQs | https://ontariogamers.ca/ | **Appearance → Homepage Top 6** (links, logos, dates, screenshots) |
+| **Other casinos** — every other casino review (bet365, TonyBet, Betway, Amazon Slots, bwin, NorthStar) + "Top-Rated Ontario Sportsbooks" (TonyBet Sportsbook), under "Other Ontario Online Casino Sites Worth Considering" | Homepage → "More Casinos" | **Casino Reviews** (each review's details box) |
 | **Payment Methods section** — hub page + guides: *Best Interac Casinos Ontario* and *5 Ontario Casinos Tested for Interac Payout Time* | https://ontariogamers.ca/payment-methods/ | **Payment Methods** (left menu) |
 | "Payment Methods" link in the **header menu** and a new **footer column** | Every page | Automatic (lists the first 5 guides) |
 | **partners@ontariogamers.ca** added next to info@ on the Contact page | https://ontariogamers.ca/contact/ | **Pages → Contact Us** |
@@ -30,9 +30,10 @@ The site has **two places** where affiliate links live:
 
 | Brand(s) | Used on | Where to add the link | Status |
 |---|---|---|---|
-| TonyBet, Jackpot City, Betway, Amazon Slots | Homepage Top 6 **and** their review pages | **Casino Reviews → (casino) → Affiliate URL** — the homepage uses it automatically (a link in *Homepage Top 6* overrides it) | ✅ Set |
-| BetMGM, bet365 | Homepage Top 6 | **Appearance → Homepage Top 6** → brand → *Affiliate link* (or the casino review's Affiliate URL) | ❌ **None set** — Play buttons go to the official Ontario site (earning nothing) |
-| FanDuel, LeoVegas, Caesars Palace, NorthStar Bets | Play buttons inside Payment Method guides | **Appearance → Homepage Top 6** → *Other brands* section | ❌ None set |
+| Jackpot City | Homepage Top 6 **and** its review page | **Casino Reviews → Jackpot City → Affiliate URL** — the homepage uses it automatically (a link in *Homepage Top 6* overrides it) | ✅ Set |
+| BetMGM, FanDuel, ToonieBet, LeoVegas, Casino Days | Homepage Top 6 | **Appearance → Homepage Top 6** → brand → *Affiliate link* | ❌ **None set** — Play buttons go to the official Ontario site (earning nothing) |
+| TonyBet, Betway, Amazon Slots | Their review pages, homepage "More Casinos" and `[og_play]` buttons | **Casino Reviews → (casino) → Affiliate URL** | ✅ Set |
+| bet365, Caesars Palace | Play buttons inside Payment Method guides | **Appearance → Homepage Top 6** → *Other brands* section | ❌ None set |
 | bwin, NorthStar Bets | Their review pages + homepage "More Casinos" | **Casino Reviews → (casino) → Affiliate URL** | ❌ Missing (no Play button shows) |
 | TonyBet Sportsbook | Homepage "Top-Rated Ontario Sportsbooks" | Stored in a hidden field — **ask the developer** to change it | ✅ Set |
 
@@ -104,7 +105,7 @@ Leave any box empty to use the default (shown in grey inside the box).
 2. **Title:** the on-page H1, e.g. `Best Visa Casinos Ontario – 5 Sites Tested [Nov 2026]`.
 3. **Body:** write it with normal blocks. Some extras:
    - **"On this page" menu:** select an H2, then go to *Block → Advanced → HTML anchor* and enter a short id (e.g. `faq`). Every H2 with an anchor appears in the menu once there are 3 or more.
-   - **Play buttons:** add a *Shortcode* block, e.g. `[og_play brand="bet365" label="Play at bet365"]`. Brands: `betmgm`, `bet365`, `tonybet`, `jackpotcity`, `betway`, `amazonslots`, `fanduel`, `leovegas`, `caesars`, `northstar`. The link comes from *Homepage Top 6*. Add `size="small"` for a compact button.
+   - **Play buttons:** add a *Shortcode* block, e.g. `[og_play brand="bet365" label="Play at bet365"]`. Brands: `betmgm`, `fanduel`, `jackpotcity`, `tooniebet`, `leovegas`, `casinodays`, `bet365`, `tonybet`, `betway`, `amazonslots`, `caesars`, `northstar`. The link comes from *Homepage Top 6*. Add `size="small"` for a compact button.
    - **Brand logo:** `[og_logo brand="fanduel"]`, or `size="lg"` for the bigger version.
 4. **Excerpt:** the **meta description** for Google (≤155 characters).
 5. **Custom fields** (optional). To show the panel: ⋮ menu → *Preferences → Panels → Custom fields*. Then use *Add New Custom Field*:
@@ -133,7 +134,7 @@ rating, **ask the developer**: those fields aren't yet editable on the Sports Pi
 | What | Where |
 |---|---|
 | Casino review logo (Betway and bwin are missing) | **Casino Reviews → (casino) → Featured image** |
-| Homepage Top 6 brand logos (BetMGM and bet365 still missing — TonyBet, Jackpot City and Amazon Slots use their review's featured image) | **Appearance → Homepage Top 6 → Logo** |
+| Homepage Top 6 brand logos (BetMGM, FanDuel, ToonieBet, LeoVegas and Casino Days still missing — Jackpot City uses its review's featured image) | **Appearance → Homepage Top 6 → Logo** |
 | Payment guide header image (optional) | **Payment Methods → (guide) → Featured image** |
 | Proof screenshots | Homepage: *Homepage Top 6 → Proof screenshot*. In a guide: an *Image* block. |
 
@@ -151,11 +152,11 @@ rating, **ask the developer**: those fields aren't yet editable on the Sports Pi
 
 ## 9. Outstanding to-do list
 
-- [ ] Add affiliate links for **BetMGM, bet365** (homepage Top 6) and **FanDuel, LeoVegas, Caesars Palace** (Appearance → Homepage Top 6 → Other brands; used in Payment guides), plus **NorthStar Bets** and **bwin** (Casino Reviews).
-- [ ] Upload **logos** for BetMGM and bet365 (Homepage Top 6), plus Betway and bwin (Featured image).
+- [ ] Add affiliate links for **BetMGM, FanDuel, ToonieBet, LeoVegas, Casino Days** (homepage Top 6) and **bet365, Caesars Palace** (Appearance → Homepage Top 6 → Other brands; used in Payment guides), plus **NorthStar Bets** and **bwin** (Casino Reviews).
+- [ ] Upload **logos** for BetMGM, FanDuel, ToonieBet, LeoVegas and Casino Days (Homepage Top 6), plus Betway and bwin (Featured image).
 - [ ] Upload the **redacted deposit screenshots** (homepage reviews + Interac guide).
 - [ ] Update the **"Last tested"** month in Homepage Top 6 whenever the tests are re-run.
-- [ ] Homepage copy to confirm with the client: bet365's payout speed is "Up to 14 hours" in the Top 6 table but "Up to 3 working days" (advertised) in the test log; the helpline numbers in the responsible-gambling table come from the client brief and should be double-checked.
+- [ ] Homepage copy to confirm with the client: the brief says "84" registered/legal casinos in two places, but iGaming Ontario lists **83** (used on the page); LeoVegas is "1-3 business days" in the Top 6 table but "Up to 5 business days" advertised in the test log; the helpline numbers in the responsible-gambling table come from the client brief and should be double-checked.
 - [ ] Interac guide copy: the intro says "6 AGCO sites", but the guide tests **5**. Fix it in the editor.
 - [ ] Confirm the **Interac Online discontinuation date** (Oct 31, 2024) quoted in the Interac guide.
 - [ ] Payout guide FAQs: *"routinely settling accounts in just over 2 hours"* (FanDuel) and *"be sure that funds will land within 2 hours"* (bet365) sound like guarantees, but the page itself says results are a single test. Consider softening them, and tell the developer so the FAQ data for Google matches.

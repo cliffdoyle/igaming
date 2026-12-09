@@ -31,6 +31,9 @@ $igo_dir     = 'https://igamingontario.ca/en/player/regulated-igaming-market';
 
 $hp_northstar_url = ontariogamers_home_post_url('northstar-bets-casino');
 $hp_bwin_url      = ontariogamers_home_post_url('bwin-casino-ontario-review-2026');
+$hp_amazon_url    = ontariogamers_home_post_url('amazon-slots-casino');
+$hp_betway_url    = ontariogamers_home_post_url('betway-casino');
+$hp_tonybet_url   = ontariogamers_home_post_url('tonybet-casino');
 ?>
 
 <main id="main" class="hp">
@@ -71,9 +74,9 @@ $hp_bwin_url      = ontariogamers_home_post_url('bwin-casino-ontario-review-2026
             </p>
             <p class="hp-hero__lead">
                 <strong>BetMGM is my no.1 Ontario casino pick right now</strong>, mainly because of its deep casino games
-                and sports betting lobby paired with its 10+ reliable payment options. However, the best casino online
-                Ontario depends on what matters most to each individual player. That’s why I’ve also ranked top Ontario
-                online casinos based on live games, mobile experience, fast payouts, usability, and more below.
+                and sports betting lobby paired with its 10+ reliable payment options. But since every player is looking
+                for something different based on their gaming preferences, I’ve also ranked top Ontario online casinos
+                based on live games, mobile experience, fast payouts, usability, and more below.
             </p>
 
             <p class="hp-age-note"><?php echo ontariogamers_icon('alert'); ?> Remember you must be at least 19 years and physically present in Ontario to play.</p>
@@ -140,9 +143,11 @@ $hp_bwin_url      = ontariogamers_home_post_url('bwin-casino-ontario-review-2026
             <h2 id="hp-compare-title">My Top 6 Online Casinos in Ontario for Real Money</h2>
             <p class="hp-section__intro">
                 Since February 2026, the expert team at OntarioGamers.ca has signed up, deposited real money, played
-                games, contacted support, and even withdrew from the 80+ casino sites licensed in Ontario. The Ontario
-                online casinos list below reveals our top 6 picks across usability, game selection, mobile compatibility,
-                banking options, customer support, and responsible gambling tools.
+                games, contacted support, and even withdrew from the 80+ casino sites licensed in Ontario.
+            </p>
+            <p class="hp-section__intro">
+                The Ontario online casinos list below reveals our top 6 picks across usability, game selection, mobile
+                compatibility, banking options, customer support, and responsible gambling tools.
             </p>
         </header>
 
@@ -214,7 +219,7 @@ $hp_bwin_url      = ontariogamers_home_post_url('bwin-casino-ontario-review-2026
                 the site, exploring the games, testing available payment gateways, and reaching support.
             </p>
             <p class="hp-section__intro">
-                BetMGM Ontario was my best overall pick, but other sites performed better in specific areas as
+                BetMGM Casino Ontario was my best overall pick, but other sites performed better in specific areas as
                 highlighted in the brief Ontario casino reviews below.
             </p>
         </header>
@@ -354,12 +359,15 @@ $hp_link = function ($label, $url) {
             <p>
                 In addition to the best online casinos Ontario we’ve listed above, we also came across a number of other
                 high-quality options, including <?php echo $hp_link('North Star Bets Casino', $hp_northstar_url); ?>,
-                LeoVegas Ontario, <?php echo $hp_link('bwin Casino Ontario', $hp_bwin_url); ?>, and FanDuel Casino Ontario.
+                <?php echo $hp_link('Amazon Slots Ontario', $hp_amazon_url); ?>, <?php echo $hp_link('bwin Casino Ontario', $hp_bwin_url); ?>,
+                and <?php echo $hp_link('Betway Casino Ontario', $hp_betway_url); ?>.
             </p>
             <p>
-                If you’re a fan of live game shows, LeoVegas Casino Ontario hosts 80+ options with immersive studios and
-                fast rounds of play. Likewise, if low transaction minimums are what matter most to you, FanDuel Casino
-                Ontario accepts deposits and withdrawals from as low as $1.
+                If you’re a fan of live game shows, <?php echo $hp_link('TonyBet Casino Ontario', $hp_tonybet_url); ?> hosts
+                a deep live dealer catalog with 500+ options, ideal for those looking for casual entry points and true
+                high-roller limits. Likewise, if a strong suite of responsible gambling tools is what matters most to
+                you, Betway Casino Ontario is worth considering with their easy-to-access loss limit, deposit limit, and
+                session reminder tools.
             </p>
             <p>
                 Our Ontario online casinos list above features the best of the best. But if you have some time to explore
